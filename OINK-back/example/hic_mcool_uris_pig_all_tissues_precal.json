@@ -1,0 +1,86 @@
+{
+  "Cerebellum": {
+    "uri": "processed_data/pig_Hi_C/LW_2W_Cerebellum_HiC_all_pre_juicebox_sorted.mcool::/resolutions/1000",
+    "expected_mono_npy": "processed_data/pig_Hi_C/hic_precal/LW_2W_Cerebellum_HiC_all_pre_juicebox_sorted_expected_per_chrom.tsv.mono.npy",
+    "tissue_id": 0,
+    "developmental_stage_id": 1,
+    "src_resolution_bp": 1000
+  },
+  "Cerebrum": {
+    "uri": "processed_data/pig_Hi_C/LW_2W_Cerebrum_HiC_all_pre_juicebox_sorted.mcool::/resolutions/1000",
+    "expected_mono_npy": "processed_data/pig_Hi_C/hic_precal/LW_2W_Cerebrum_HiC_all_pre_juicebox_sorted_expected_per_chrom.tsv.mono.npy",
+    "tissue_id": 1,
+    "developmental_stage_id": 1,
+    "src_resolution_bp": 1000
+  },
+  "Fat": {
+    "uri": "processed_data/pig_Hi_C/LW_2W_Fat_HiC_all_pre_juicebox_sorted.mcool::/resolutions/1000",
+    "expected_mono_npy": "processed_data/pig_Hi_C/hic_precal/LW_2W_Fat_HiC_all_pre_juicebox_sorted_expected_per_chrom.tsv.mono.npy",
+    "tissue_id": 2,
+    "developmental_stage_id": 1,
+    "src_resolution_bp": 1000
+  },
+  "Heart": {
+    "uri": "processed_data/pig_Hi_C/LW_2W_Heart_HiC_all_pre_juicebox_sorted.mcool::/resolutions/1000",
+    "expected_mono_npy": "processed_data/pig_Hi_C/hic_precal/LW_2W_Heart_HiC_all_pre_juicebox_sorted_expected_per_chrom.tsv.mono.npy",
+    "tissue_id": 3,
+    "developmental_stage_id": 1,
+    "src_resolution_bp": 1000
+  },
+  "Intestine": {
+    "uri": "processed_data/pig_Hi_C/LW_2W_Intestine_HiC_all_pre_juicebox_sorted.mcool::/resolutions/1000",
+    "expected_mono_npy": "processed_data/pig_Hi_C/hic_precal/LW_2W_Intestine_HiC_all_pre_juicebox_sorted_expected_per_chrom.tsv.mono.npy",
+    "tissue_id": 4,
+    "developmental_stage_id": 1,
+    "src_resolution_bp": 1000
+  },
+  "Kidney": {
+    "uri": "processed_data/pig_Hi_C/LW_2W_Kidney_HiC_all_pre_juicebox_sorted.mcool::/resolutions/1000",
+    "expected_mono_npy": "processed_data/pig_Hi_C/hic_precal/LW_2W_Kidney_HiC_all_pre_juicebox_sorted_expected_per_chrom.tsv.mono.npy",
+    "tissue_id": 5,
+    "developmental_stage_id": 1,
+    "src_resolution_bp": 1000
+  },
+  "Liver": {
+    "uri": "processed_data/pig_Hi_C/LW_2W_Liver_HiC_all_pre_juicebox_sorted.mcool::/resolutions/1000",
+    "expected_mono_npy": "processed_data/pig_Hi_C/hic_precal/LW_2W_Liver_HiC_all_pre_juicebox_sorted_expected_per_chrom.tsv.mono.npy",
+    "tissue_id": 6,
+    "developmental_stage_id": 1,
+    "src_resolution_bp": 1000
+  },
+  "Lung": {
+    "uri": "processed_data/pig_Hi_C/LW_2W_Lung_HiC_all_pre_juicebox_sorted.mcool::/resolutions/1000",
+    "expected_mono_npy": "processed_data/pig_Hi_C/hic_precal/LW_2W_Lung_HiC_all_pre_juicebox_sorted_expected_per_chrom.tsv.mono.npy",
+    "tissue_id": 7,
+    "developmental_stage_id": 1,
+    "src_resolution_bp": 1000
+  },
+  "Muscle": {
+    "uri": "processed_data/pig_Hi_C/LW_2W_Muscle_HiC_all_pre_juicebox_sorted.mcool::/resolutions/1000",
+    "expected_mono_npy": "processed_data/pig_Hi_C/hic_precal/LW_2W_Muscle_HiC_all_pre_juicebox_sorted_expected_per_chrom.tsv.mono.npy",
+    "tissue_id": 8,
+    "developmental_stage_id": 1,
+    "src_resolution_bp": 1000
+  },
+  "Pancreas": {
+    "uri": "processed_data/pig_Hi_C/LW_2W_Pancreas_HiC_all_pre_juicebox_sorted.mcool::/resolutions/1000",
+    "expected_mono_npy": "processed_data/pig_Hi_C/hic_precal/LW_2W_Pancreas_HiC_all_pre_juicebox_sorted_expected_per_chrom.tsv.mono.npy",
+    "tissue_id": 9,
+    "developmental_stage_id": 1,
+    "src_resolution_bp": 1000
+  },
+  "Spleen": {
+    "uri": "processed_data/pig_Hi_C/LW_2W_Spleen_HiC_all_pre_juicebox_sorted.mcool::/resolutions/1000",
+    "expected_mono_npy": "processed_data/pig_Hi_C/hic_precal/LW_2W_Spleen_HiC_all_pre_juicebox_sorted_expected_per_chrom.tsv.mono.npy",
+    "tissue_id": 10,
+    "developmental_stage_id": 1,
+    "src_resolution_bp": 1000
+  },
+  "Thymus": {
+    "uri": "processed_data/pig_Hi_C/LW_2W_Thymus_HiC_all_pre_juicebox_sorted.mcool::/resolutions/1000",
+    "expected_mono_npy": "processed_data/pig_Hi_C/hic_precal/LW_2W_Thymus_HiC_all_pre_juicebox_sorted_expected_per_chrom.tsv.mono.npy",
+    "tissue_id": 11,
+    "developmental_stage_id": 1,
+    "src_resolution_bp": 1000
+  }
+}
